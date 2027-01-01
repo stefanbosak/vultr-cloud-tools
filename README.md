@@ -25,13 +25,13 @@
 | **Kubectl** | [`v1.38.0`](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0) |
 | **Kustomize** | [`5.8.3`](https://github.com/kubernetes-sigs/kustomize/releases/tag/kustomize/v5.8.3) |
 | **Sofka** | [`v0.44.1`](https://github.com/nklmilojevic/sofka/releases/tag/v0.44.1) |
-| **SwarmCLI** | [`v2.7.0`](https://github.com/Eldara-Tech/swarmcli/releases/tag/v2.7.0) |
+| **SwarmCLI** | [`v2.8.0-rc1`](https://github.com/Eldara-Tech/swarmcli/releases/tag/v2.8.0-rc1) |
 | **Terraform** | [`1.17.3`](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) |
 | **Terragrunt** | [`v1.3.0-rc1`](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.3.0-rc1) |
 | **OpenTofu** | [`1.13.14`](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) |
 | **Vultr CLI** | [`v3.12.0`](https://github.com/vultr/vultr-cli/releases/tag/v3.12.0) |
 
-> 🔄 Last updated: 2026-12-29T06:29:25Z · [Build #243](https://github.com/stefanbosak/vultr-cloud-tools/actions/runs/52465134834)
+> 🔄 Last updated: 2026-12-30T22:27:06Z · [Build #244](https://github.com/stefanbosak/vultr-cloud-tools/actions/runs/53117961185)
 <!-- VERSION_INFO_END -->
 
 ---
